@@ -20,4 +20,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "CMPMigration"
-include(":app")
+include(":composeApp")
